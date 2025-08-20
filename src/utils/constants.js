@@ -1,0 +1,7 @@
+export const defaultPrompts = {
+  quiz: `Gere um quizz em português do Brasil com as seguintes especificações:\n- Tópico: {topic}\n- Dificuldade: {difficulty}\n- Número de questões: {numQuestions}\n- Número de alternativas por questão: {numOptions}\n{context}\nSua resposta DEVE ser um objeto JSON válido, sem nenhum texto ou formatação adicional. A estrutura deve ser:\n{\n  "questions": [\n    {\n      "question": "Texto da pergunta",\n      "options": ["Alternativa 1", "Alternativa 2", "Alternativa 3", "Alternativa 4"],\n      "correctAnswer": "A alternativa correta",\n      "explanation": "Uma explicação didática e detalhada sobre a resposta correta, e por que as outras estão incorretas."\n    }\n  ]\n}\nCertifique-se de que "correctAnswer" seja idêntico a um dos valores em "options".`,
+  tutor: `Como um tutor de IA, analise o desempenho do aluno neste quizz.\nTópico: {topic}\nResultados:\n{results}\nForneça um feedback construtivo e personalizado. Destaque os pontos fortes e as áreas que precisam de melhoria. Sugira um plano de estudos simples e prático. Formate a resposta de forma clara e motivadora, usando títulos como "Feedback do Tutor IA" e "Seu Plano de Estudos".`
+};
+
+export const GEMINI_API_KEY = "";
+export const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${GEMINI_API_KEY}`;

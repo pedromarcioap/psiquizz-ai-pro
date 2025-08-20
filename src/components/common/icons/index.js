@@ -1,0 +1,11 @@
+export { default as BrainIcon } from './brain-icon';
+export { default as BookOpenIcon } from './book-open-icon';
+export { default as PlusCircleIcon } from './plus-circle-icon';
+export { default as UploadIcon } from './upload-icon';
+export { default as CheckCircleIcon } from './check-circle-icon';
+export { default as XCircleIcon } from './x-circle-icon';
+export { default as LightBulbIcon } from './light-bulb-icon';
+export { default as ArrowLeftIcon } from './arrow-left-icon';
+export { default as CogIcon } from './cog-icon';
+export { default as LogoutIcon } from './logout-icon';
+export { default as GoogleIcon } from './google-icon';
